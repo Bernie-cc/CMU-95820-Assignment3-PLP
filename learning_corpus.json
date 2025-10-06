@@ -1,0 +1,80 @@
+[
+    {
+      "title": "Common risk factors in the returns on stocks and bonds (Fama & French, 1993)",
+      "url": "https://www.bauer.uh.edu/rsusmel/phd/Fama-French_JFE93.pdf",
+      "type": "paper",
+      "relevance": "Defines the market, size, and value factors; foundation of the three-factor model for explaining stock and bond returns.",
+      "notes": "keywords: factor model, SMB, HML, regression, risk premium"
+    },
+    {
+      "title": "A five-factor asset pricing model (Fama & French, 2015)",
+      "url": "https://tevgeniou.github.io/EquityRiskFactors/bibliography/FiveFactor.pdf",
+      "type": "paper",
+      "relevance": "Extends the three-factor model by adding profitability and investment factors; evaluates cross-sectional explanatory power.",
+      "notes": "keywords: profitability, investment, cross-section, CAPM extension"
+    },
+    {
+      "title": "Understanding Style Premia (AQR, 2014)",
+      "url": "https://images.aqr.com/-/media/AQR/Documents/Insights/Journal-Article/Understanding-Style-Premia.pdf",
+      "type": "whitepaper",
+      "relevance": "Summarizes the long-term risk premiums associated with value, momentum, low volatility, and quality styles across asset classes.",
+      "notes": "keywords: style premia, value, momentum, volatility, quality"
+    },
+    {
+      "title": "MSCI Barra Factor Indexes Methodology (2017)",
+      "url": "https://www.msci.com/eqb/methodology/meth_docs/MSCI_Barra_Factor_Indexes_Methodology_June2017.pdf",
+      "type": "methodology",
+      "relevance": "Describes the methodology for constructing factor indexes and measuring exposures used in index investing.",
+      "notes": "keywords: index construction, factor exposure, MSCI"
+    },
+    {
+      "title": "Building Diversified Portfolios that Outperform Out-of-Sample (Lopez de Prado, 2016)",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2708678",
+      "type": "paper",
+      "relevance": "Introduces Hierarchical Risk Parity (HRP), improving robustness of portfolio optimization compared to traditional mean-variance methods.",
+      "notes": "keywords: HRP, diversification, covariance clustering"
+    },
+    {
+      "title": "The Black-Litterman Approach (Meucci, 2010)",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1117574",
+      "type": "paper",
+      "relevance": "Presents a Bayesian framework that combines prior information and investor views for portfolio optimization.",
+      "notes": "keywords: Bayesian inference, asset allocation, equilibrium returns"
+    },
+    {
+        "title": "Advances in Financial Machine Learning (Lopez de Prado, 2018)",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3188177",
+        "type": "book",
+        "relevance": "Introduces modern ML techniques for financial data, such as meta-labeling, feature importance, and model validation.",
+        "notes": "keywords: meta-labeling, feature selection, model validation, ML finance"
+      },
+      {
+        "title": "Foundations of Factor Investing (MSCI, 2013)",
+        "url": "https://www.msci.com/documents/1296102/1336482/Foundations_of_Factor_Investing.pdf",
+        "type": "whitepaper",
+        "relevance": "Introduces the theoretical foundations of factor investing, explaining how factor indexes are constructed and exposures measured.",
+        "notes": "keywords: factor investing, MSCI, index construction, exposure measurement"
+      },
+      {
+        "title": "An Overview of Factor Investing (Fidelity, 2018)",
+        "url": "https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/fidelity/fidelity-overview-of-factor-investing.pdf",
+        "type": "whitepaper",
+        "relevance": "Provides a broad overview of factor investing, discussing the main factors, their cyclical behavior, and their role in portfolio construction.",
+        "notes": "keywords: factor overview, investment cycle, portfolio design, Fidelity"
+      },
+      {
+        "title": "Guide to Factor Investing in Equity Markets (Robeco, 2018)",
+        "url": "https://www.robeco.com/files/docm/docu-robeco-guide-to-factor-investing-global.pdf",
+        "type": "whitepaper",
+        "relevance": "Comprehensive guide to factor investing covering concept, implementation, costs, and integration into portfolio management.",
+        "notes": "keywords: factor guide, implementation, cost, equity markets, Robeco"
+      },
+      {
+        "title": "Factor Investing in Practice: A Trustees’ Guide (Top1000Funds, 2014)",
+        "url": "https://www.top1000funds.com/wp-content/uploads/2014/03/Factor-investing-in-practice.pdf",
+        "type": "report",
+        "relevance": "Practical introduction for institutional investors on integrating factor investing into governance and portfolio design.",
+        "notes": "keywords: institutional investing, governance, factor allocation"
+      }
+  ]
+  
