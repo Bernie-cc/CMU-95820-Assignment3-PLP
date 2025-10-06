@@ -11,7 +11,7 @@ A Retrieval-Augmented Generation (RAG) system designed for quantitative investin
 - **Batch Processing**: Efficient processing of multiple PDF documents
 - **Similarity Scoring**: Provides relevance scores for retrieved documents
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 CMU-95820-Assignment3-PLP/
