@@ -167,3 +167,51 @@ with tabs[-1]:
             st.markdown("---")
     else:
         st.info("No learning history yet. Complete a question to begin.")
+
+
+# === System Self-Reflection ===
+st.markdown("## 🤖 System Self-Reflection")
+
+if os.path.exists("logs/learning_log.jsonl"):
+    with open("logs/learning_log.jsonl", "r", encoding="utf-8") as f:
+        logs = [json.loads(line) for line in f]
+    if st.button("Generate Reflection Summary"):
+        with st.spinner("Analyzing past learning logs..."):
+            # 构造上下文（最近10条）
+            last_logs = logs[-10:]
+            history = "\n\n".join(
+                [f"Q: {e['question']}\nA: {e['answer']}" for e in last_logs]
+            )
+            reflection_prompt = (
+                "You are an AI learning assistant reflecting on what has been learned so far.\n"
+                "Based on the following recent Q&A logs, summarize the main financial concepts covered, "
+                "insights gained, and remaining open questions or gaps in understanding. You should give a long answer.\n\n"
+                f"{history}\n\nReflection:"
+            )
+            reflection = rag.llm_pipeline(
+                reflection_prompt,
+                max_length=600,
+                temperature=0.5,
+                do_sample=False,
+                pad_token_id=rag.llm_tokenizer.eos_token_id,
+            )[0]["generated_text"]
+            st.markdown("### 🪞 Reflection Result")
+            st.markdown(reflection)
+
+            # 保存反思日志
+            os.makedirs("logs", exist_ok=True)
+            with open("logs/reflection_log.jsonl", "a", encoding="utf-8") as f:
+                f.write(
+                    json.dumps(
+                        {
+                            "timestamp": datetime.now().isoformat(),
+                            "reflection": reflection,
+                            "num_sessions": len(last_logs),
+                        },
+                        ensure_ascii=False,
+                    )
+                    + "\n"
+                )
+            st.success("✅ Reflection saved to logs/reflection_log.jsonl")
+else:
+    st.info("No Q&A logs found. Complete some learning sessions first.")
